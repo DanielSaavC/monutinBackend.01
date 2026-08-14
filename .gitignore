@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.secrets/
+credentials/
+service-account*.json
+gcp-credentials*.json
+application_default_credentials.json
+
+# Private uploads and temporary image processing
+uploads/
+tmp/
+.tmp/

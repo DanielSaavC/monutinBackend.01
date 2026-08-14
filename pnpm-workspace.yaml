@@ -1,0 +1,4 @@
+allowBuilds:
+  bcrypt: false
+  protobufjs: true
+  unrs-resolver: true
